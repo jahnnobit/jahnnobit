@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Jahnnobi Talukdar 👋</h1>
 <p align="center">
   Data &amp; Machine Learning · turning datasets into decisions
@@ -81,14 +80,39 @@
 
 ---
 
-### GitHub Stats
+### whoami
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jahnnobit&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jahnnobit&layout=compact&hide_border=true&langs_count=8" alt="top langs">
-</p>
+```python
+class JahnnobiTalukdar:
+    role     = "Data Analyst / ML"
+    domain   = "healthcare & digital health"
+    toolbox  = ["Python", "pandas", "scikit-learn", "SQL", "Plotly/Dash", "Streamlit"]
+    believes = "a model no one can read is a model no one will trust"
 
-<!--
-  The two cards above are rendered by github-readme-stats (third-party, free).
-  If you prefer zero external services, delete this whole section.
--->
+    def workflow(self, messy_data):
+        clean   = self.wrangle(messy_data)     # nulls, types, outliers
+        insight = self.explore(clean)          # EDA, stats, correlations
+        model   = self.fit(clean)              # baseline -> tuned -> validated
+        return self.explain(model, insight)    # a dashboard a human can act on
+```
+
+---
+
+### How I turn data into decisions
+
+```mermaid
+flowchart LR
+    A[Raw data] --> B["Clean & validate"]
+    B --> C[Exploratory analysis]
+    C --> D["Model & test"]
+    D --> E[Interactive dashboard]
+    E --> F[Decision]
+    C -. new questions .-> B
+    D -. "leakage / underfit" .-> C
+```
+
+---
+
+### Currently
+
+`ML [■■■■■■■□□□]`&nbsp;&nbsp; `Data analysis [■■■■■■■■□□]`&nbsp;&nbsp; `SQL [■■■■■■□□□□]`&nbsp;&nbsp; `Digital-health analytics [■■■□□□□□□□]`
