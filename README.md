@@ -1,127 +1,70 @@
-<div align="center">
+# Jahnnobi Talukdar — Portfolio
 
-# Jahnnobi Talukdar
+Next.js 16 (App Router) + Tailwind v4 + TypeScript. Bilingual (EN / DE) portfolio
+for a Digital Health & Data Science MSc, with per-project case-study pages.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=2F81F7&center=true&vCenter=true&width=680&height=55&lines=Data+Analyst++%7C++Machine+Learning;I+turn+messy+data+into+decisions;Healthcare+%26+digital-health+analytics;Dashboards+humans+can+actually+read)](https://github.com/jahnnobit)
+## Run
 
-<a href="https://www.linkedin.com/in/jahnnobi-talukdar-261b53285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:jahnnobit@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://github.com/jahnnobit"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-
-</div>
-
-```text
->>> jahnnobi.describe()
-role      Data Analyst / Machine Learning
-domain    healthcare & digital health
-motto     a model no one can read is a model no one will trust
-status    building dashboards that explain, not just display
+```bash
+npm install
+npm run dev      # http://localhost:3000  → redirects to /en or /de
+npm run build
+npx eslint src   # lint
 ```
 
----
+## Design system
 
-### About
+- **Style:** Accessible & Ethical — high contrast, WCAG-minded, calm.
+- **Palette:** deep teal `#0e7c86` + health green `#0f9d77` on warm near-white; full dark mode.
+- **Type:** Figtree (headings) · Noto Sans (body) · Newsreader italic (accents), self-hosted via `next/font`.
 
-- 🔭 Focused on **data analysis, machine learning, and interactive dashboards**
-- 🏥 Domain interest: **healthcare & digital-health analytics** — clinical, diagnostic, and operational data
-- 🧠 Comfortable across the full pipeline: cleaning → EDA → modelling → deployment
-- 🌱 Currently deepening **machine learning, data analysis, SQL, and predictive analytics for digital health**
-- 📊 I like making models **legible** — apps and plots that non-technical people can read
-- 📫 Reach me at **jahnnobit@gmail.com**
+## Routes
 
----
+| Path | What |
+|------|------|
+| `/` | redirects to `/en` or `/de` (Accept-Language) |
+| `/[locale]` | one-page portfolio: hero, work, education, skills, about, contact |
+| `/[locale]/work/[slug]` | full case study per project |
+| `/icon`, `/[locale]/opengraph-image` | generated favicon (JT monogram) + social card |
+| `/robots.txt`, `/sitemap.xml` | generated, both locales + hreflang |
 
-### Tech Stack
+## Editing content
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-</p>
+All copy lives in **`src/content/`**:
 
-**Data &amp; ML**
-<p>
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" alt="SciPy">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter">
-</p>
+| File | What |
+|------|------|
+| `en.ts` | English — source of truth |
+| `de.ts` | German — **first-draft translation, have a native speaker review** |
+| `types.ts` | shape (don't need to touch) |
 
-**Visualisation &amp; Apps**
-<p>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/Dash-008DE4?style=flat&logo=plotly&logoColor=white" alt="Dash">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat&logo=python&logoColor=white" alt="Seaborn">
-</p>
+Keep `en.ts` and `de.ts` in the same shape. Real data is in place; the
+remaining **`TODO:`** markers are:
+- project `repo` links → currently the GitHub profile; point each at its repo
+- project detail `results` figures marked `TODO %` / `TODO (…)` → real accuracy,
+  sensitivity, record counts
+- breast-cancer dataset name (guessed: Wisconsin Diagnostic) → confirm
+- LinkedIn URL assumes `/in/jahnnobi-talukdar`
 
-**Tools**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Git%20LFS-F64935?style=flat&logo=git&logoColor=white" alt="Git LFS">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code">
-</p>
+Optional, uncomment in `en.ts` / `de.ts` when ready:
+- `thesis: {…}` — the Education section renders a highlighted thesis card automatically
+- `experience: [{…}]` — renders an Experience sub-list under Education
 
-<!-- Add SQL / R / Docker badges here once you're actually using them. -->
+Other:
+- `public/Jahnnobi-Talukdar-CV.pdf` — real CV (currently a stub PDF)
+- phone number from the CV is deliberately **not** on the site (scraper/spam risk)
+- domain string `jahnnobitalukdar.com` in `layout.tsx`, `sitemap.ts`, `robots.ts`, `opengraph-image.tsx`
+- `UNIVERSITY` / `HOCHSCHULE` const at the top of each content file (currently "SRH University", campus Fürth)
 
----
+## Notable pieces
 
-### Projects
+- **`components/threshold-explorer.tsx`** — interactive decision-threshold widget
+  on the breast-cancer project. Synthetic 1,000-sample set (~37% malignant),
+  deterministic, no deps; slider trades sensitivity vs specificity, with a
+  confusion-matrix table for screen readers.
+- **`proxy.ts`** — locale redirect (Next 16 renamed `middleware` → `proxy`).
+- **`components/locale-switcher.tsx`** — swaps the locale segment, keeps the path.
 
-#### 🩺 [Breast Cancer Analysis Dashboard](https://github.com/jahnnobit/BreastCancer-Analysis-Dashboard)
-`Python` · `Plotly Dash` · `scikit-learn` · `pandas`
-- Interactive dashboard for exploratory analysis of breast-cancer diagnostic data
-- Malignant vs benign comparison through dynamic visualisations, PCA, and class-separation stats
-- Live-trained classifier with a prediction sandbox — built for healthcare analysts and students
+## Deploy
 
-#### 📅 [Medical Appointment No-Show EDA](https://github.com/jahnnobit/<REPO-NAME>)
-`Python` · `pandas` · `Matplotlib` / `Seaborn`
-- Data cleaning and preprocessing on a healthcare appointments dataset
-- EDA to surface the patterns and trends behind patient no-shows
-- Findings and visualisations documented in a clear, structured notebook
-
-#### 🏠 [German Real Estate AI Predictor](https://github.com/jahnnobit/German-housing-project)
-`Python` · `scikit-learn` · `Streamlit` · `Git LFS`
-- Full-stack rental-price prediction app — Linear Regression trained on 270,000+ listings across Germany
-- Managed a ~2.1 GB dataset with Git LFS; full pipeline from preprocessing → modelling → deployment
-- Streamlit app with side-by-side city comparison and deal evaluation
-
----
-
-### whoami
-
-```python
-class JahnnobiTalukdar:
-    role     = "Data Analyst / ML"
-    domain   = "healthcare & digital health"
-    toolbox  = ["Python", "pandas", "scikit-learn", "SQL", "Plotly/Dash", "Streamlit"]
-    believes = "a model no one can read is a model no one will trust"
-
-    def workflow(self, messy_data):
-        clean   = self.wrangle(messy_data)     # nulls, types, outliers
-        insight = self.explore(clean)          # EDA, stats, correlations
-        model   = self.fit(clean)              # baseline -> tuned -> validated
-        return self.explain(model, insight)    # a dashboard a human can act on
-```
-
----
-
-### How I turn data into decisions
-
-```mermaid
-flowchart LR
-    A[Raw data] --> B["Clean & validate"]
-    B --> C[Exploratory analysis]
-    C --> D["Model & test"]
-    D --> E[Interactive dashboard]
-    E --> F[Decision]
-    C -. new questions .-> B
-    D -. "leakage / underfit" .-> C
-```
-
----
-
-### Currently
-
-`ML [■■■■■■■□□□]`&nbsp;&nbsp; `Data analysis [■■■■■■■■□□]`&nbsp;&nbsp; `SQL [■■■■■■□□□□]`&nbsp;&nbsp; `Digital-health analytics [■■■□□□□□□□]`
+Push to GitHub, import on Vercel (zero config). Add the custom domain there.
