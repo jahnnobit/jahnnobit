@@ -1,70 +1,50 @@
-# Jahnnobi Talukdar — Portfolio
+<div align="center">
 
-Next.js 16 (App Router) + Tailwind v4 + TypeScript. Bilingual (EN / DE) portfolio
-for a Digital Health & Data Science MSc, with per-project case-study pages.
+<img src="assets/banner.svg" width="100%" alt="Jahnnobi Talukdar — Data Analyst / Machine Learning" />
 
-## Run
+<br>
 
-```bash
-npm install
-npm run dev      # http://localhost:3000  → redirects to /en or /de
-npm run build
-npx eslint src   # lint
-```
+<a href="https://www.linkedin.com/in/jahnnobi-talukdar-261b53285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:jahnnobit@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 
-## Design system
+</div>
 
-- **Style:** Accessible & Ethical — high contrast, WCAG-minded, calm.
-- **Palette:** deep teal `#0e7c86` + health green `#0f9d77` on warm near-white; full dark mode.
-- **Type:** Figtree (headings) · Noto Sans (body) · Newsreader italic (accents), self-hosted via `next/font`.
+<br>
 
-## Routes
+## Hi, I'm Jahnnobi 👋
 
-| Path | What |
-|------|------|
-| `/` | redirects to `/en` or `/de` (Accept-Language) |
-| `/[locale]` | one-page portfolio: hero, work, education, skills, about, contact |
-| `/[locale]/work/[slug]` | full case study per project |
-| `/icon`, `/[locale]/opengraph-image` | generated favicon (JT monogram) + social card |
-| `/robots.txt`, `/sitemap.xml` | generated, both locales + hreflang |
+I'm a data analyst working toward machine learning, with a focus on **healthcare and
+digital-health data**. I enjoy the whole path — taking a messy dataset, finding what
+it actually says, building a model on it, and turning that into something a
+non-technical person can read and act on.
 
-## Editing content
+Mostly **Python** — pandas, scikit-learn, Plotly/Dash, Streamlit — plus SQL.
 
-All copy lives in **`src/content/`**:
+<br>
 
-| File | What |
-|------|------|
-| `en.ts` | English — source of truth |
-| `de.ts` | German — **first-draft translation, have a native speaker review** |
-| `types.ts` | shape (don't need to touch) |
+## Projects
 
-Keep `en.ts` and `de.ts` in the same shape. Real data is in place; the
-remaining **`TODO:`** markers are:
-- project `repo` links → currently the GitHub profile; point each at its repo
-- project detail `results` figures marked `TODO %` / `TODO (…)` → real accuracy,
-  sensitivity, record counts
-- breast-cancer dataset name (guessed: Wisconsin Diagnostic) → confirm
-- LinkedIn URL assumes `/in/jahnnobi-talukdar`
+### 🩺 [Breast Cancer Analysis Dashboard](https://github.com/jahnnobit/BreastCancer-Analysis-Dashboard)
 
-Optional, uncomment in `en.ts` / `de.ts` when ready:
-- `thesis: {…}` — the Education section renders a highlighted thesis card automatically
-- `experience: [{…}]` — renders an Experience sub-list under Education
+An interactive dashboard for exploring breast-cancer diagnostic data — malignant vs
+benign comparison through dynamic charts, PCA, and per-feature separation statistics,
+plus a classifier that trains live on the data with a prediction sandbox.
 
-Other:
-- `public/Jahnnobi-Talukdar-CV.pdf` — real CV (currently a stub PDF)
-- phone number from the CV is deliberately **not** on the site (scraper/spam risk)
-- domain string `jahnnobitalukdar.com` in `layout.tsx`, `sitemap.ts`, `robots.ts`, `opengraph-image.tsx`
-- `UNIVERSITY` / `HOCHSCHULE` const at the top of each content file (currently "SRH University", campus Fürth)
+`Python` · `Plotly Dash` · `scikit-learn` · `pandas`
 
-## Notable pieces
+### 🏠 [German Real Estate AI Predictor](https://github.com/jahnnobit/German-housing-project)
 
-- **`components/threshold-explorer.tsx`** — interactive decision-threshold widget
-  on the breast-cancer project. Synthetic 1,000-sample set (~37% malignant),
-  deterministic, no deps; slider trades sensitivity vs specificity, with a
-  confusion-matrix table for screen readers.
-- **`proxy.ts`** — locale redirect (Next 16 renamed `middleware` → `proxy`).
-- **`components/locale-switcher.tsx`** — swaps the locale segment, keeps the path.
+A rental-price prediction app for the German market — a Linear Regression model
+trained on 270,000+ listings, served through Streamlit with side-by-side city
+comparison. Full pipeline from preprocessing to deployment; the ~2.1 GB dataset is
+version-controlled with Git LFS.
 
-## Deploy
+`Python` · `scikit-learn` · `Streamlit` · `Git LFS`
 
-Push to GitHub, import on Vercel (zero config). Add the custom domain there.
+### 📅 [Medical Appointment No-Show EDA](https://github.com/jahnnobit/<REPO-NAME>)
+
+Exploratory analysis of a healthcare appointments dataset — cleaning, preprocessing,
+and visual analysis of the factors behind patient no-shows, documented as a clear,
+structured notebook.
+
+`Python` · `pandas` · `Matplotlib` / `Seaborn`
