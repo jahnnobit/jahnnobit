@@ -1,22 +1,31 @@
-<h1 align="center">Hi, I'm Jahnnobi Talukdar 👋</h1>
-<p align="center">
-  Data &amp; Machine Learning · turning datasets into decisions
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/<HANDLE>/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:jahnnobit@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/jahnnobit"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://komarev.com/ghpvc/?username=jahnnobit&label=Profile%20views&color=0e75b6&style=flat" alt="views">
-</p>
+# Jahnnobi Talukdar
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=2F81F7&center=true&vCenter=true&width=680&height=55&lines=Data+Analyst++%7C++Machine+Learning;I+turn+messy+data+into+decisions;Healthcare+%26+digital-health+analytics;Dashboards+humans+can+actually+read)](https://github.com/jahnnobit)
+
+<a href="https://www.linkedin.com/in/jahnnobi-talukdar-261b53285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:jahnnobit@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/jahnnobit"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+
+</div>
+
+```text
+>>> jahnnobi.describe()
+role      Data Analyst / Machine Learning
+domain    healthcare & digital health
+motto     a model no one can read is a model no one will trust
+status    building dashboards that explain, not just display
+```
 
 ---
 
 ### About
 
 - 🔭 Focused on **data analysis, machine learning, and interactive dashboards**
+- 🏥 Domain interest: **healthcare & digital-health analytics** — clinical, diagnostic, and operational data
 - 🧠 Comfortable across the full pipeline: cleaning → EDA → modelling → deployment
-- 🌱 Currently deepening **<CURRENT LEARNING — e.g. deep learning / MLOps>**
+- 🌱 Currently deepening **machine learning, data analysis, SQL, and predictive analytics for digital health**
 - 📊 I like making models **legible** — apps and plots that non-technical people can read
 - 📫 Reach me at **jahnnobit@gmail.com**
 
@@ -72,7 +81,7 @@
 - EDA to surface the patterns and trends behind patient no-shows
 - Findings and visualisations documented in a clear, structured notebook
 
-#### 🏠 [German Real Estate AI Predictor](https://github.com/jahnnobit/<REPO-NAME>)
+#### 🏠 [German Real Estate AI Predictor](https://github.com/jahnnobit/German-housing-project)
 `Python` · `scikit-learn` · `Streamlit` · `Git LFS`
 - Full-stack rental-price prediction app — Linear Regression trained on 270,000+ listings across Germany
 - Managed a ~2.1 GB dataset with Git LFS; full pipeline from preprocessing → modelling → deployment
