@@ -106,18 +106,27 @@ Yes — but by less than it first appears.
 
 <br>
 
-## How I work
+## How I work — the enzyme pipeline, end to end
+
+Real numbers from [`enzyme-variant-browser`](https://github.com/jahnnobit/enzyme-variant-browser).
+Every stage either keeps a row or says why it dropped it.
 
 ```mermaid
 flowchart LR
-    A[Dated snapshot] --> B[Clean and validate]
-    B --> C[Explore]
-    C --> D[Baseline that cannot learn]
-    D --> E[Model, grouped CV]
-    E --> F[Leak check]
-    F --> G[App or dashboard]
-    E -. "beaten by the baseline" .-> C
-    F -. "too good to be true" .-> B
+    A["UniProt snapshot<br/>10,931 enzymes"] --> B["48,931 single<br/>substitutions"]
+    B --> C{"18 ordered<br/>labelling rules"}
+    C -->|"26,796 unclear"| X["Dropped,<br/>not guessed"]
+    C --> D["22,135 labelled<br/>73.4% damaging"]
+    D --> E["Biochemical features<br/>BLOSUM62 · charge · active site"]
+    E --> F["Biochemistry rules<br/>0.663"]
+    E --> G["Gradient boosting<br/>grouped by protein · 0.718"]
+    F --> H{"Beats the<br/>rules?"}
+    G --> H
+    H -->|"+0.055"| I["External test<br/>450 unseen enzymes"]
+    I --> J["0.688 vs 0.638<br/>the honest number"]
+
+    style X fill:#30363d,stroke:#8b949e,color:#c9d1d9
+    style J fill:#1b4332,stroke:#2dd4a7,color:#d8f3dc
 ```
 
 <br>
