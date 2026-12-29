@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Jahnnobi Talukdar — Data Analyst and Machine Learning, healthcare and life sciences">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/><stop offset="0.55" stop-color="#11324a"/><stop offset="1" stop-color="#0f3b3a"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/><stop offset="0.6" stop-color="#2dd4a7"/><stop offset="1" stop-color="#2dd4a7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="box"><rect width="1200" height="280" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#box)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <!-- data motif: a scatter rising to a fitted line -->
+    <g opacity="0.5">
+      <path d="M770 212 C 850 196, 920 150, 1010 104 S 1130 60, 1160 52" fill="none" stroke="#2dd4a7" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+      <g fill="#2f81f7">
+        <circle cx="782" cy="216" r="4.5"/><circle cx="826" cy="200" r="4.5"/><circle cx="864" cy="205" r="4.5"/>
+        <circle cx="902" cy="172" r="4.5"/><circle cx="940" cy="158" r="4.5"/><circle cx="978" cy="128" r="4.5"/>
+        <circle cx="1016" cy="112" r="4.5"/><circle cx="1054" cy="96" r="4.5"/><circle cx="1092" cy="74" r="4.5"/><circle cx="1130" cy="62" r="4.5"/>
+      </g>
+      <g fill="#2dd4a7" opacity="0.85">
+        <circle cx="804" cy="186" r="3"/><circle cx="884" cy="226" r="3"/><circle cx="958" cy="186" r="3"/><circle cx="1036" cy="140" r="3"/><circle cx="1112" cy="100" r="3"/>
+      </g>
+      <g stroke="#9fb3c8" stroke-width="1" opacity="0.18">
+        <line x1="760" y1="240" x2="1170" y2="240"/><line x1="760" y1="180" x2="1170" y2="180"/><line x1="760" y1="120" x2="1170" y2="120"/><line x1="760" y1="60" x2="1170" y2="60"/>
+      </g>
+    </g>
+    <text x="64" y="112" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-0.5">Jahnnobi Talukdar</text>
+    <rect x="64" y="134" width="300" height="4" rx="2" fill="url(#rule)"/>
+    <text x="64" y="178" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="600" fill="#2dd4a7">Data Analyst → Machine Learning</text>
+    <text x="64" y="216" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#9fb3c8">Healthcare, clinical &amp; life-sciences data · models built to be understood</text>
+  </g>
+</svg>
